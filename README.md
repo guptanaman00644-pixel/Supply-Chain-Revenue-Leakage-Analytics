@@ -108,7 +108,8 @@ Avg Cart Conversion % = AVERAGE('PowerBI_SupplyChain_Master'[Cart_Conversion_Rat
 ## 🚀 How to Run This Project Locally
 1. Clone this repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/guptanaman00644-pixel/Supply-Chain-Revenue-Leakage-Analytics.git
+
    ```
 2. Open `Supply_Chain_Revenue_Leakage_Dashboard.pbix` in **Microsoft Power BI Desktop** (no external database connection required—the cleaned data model is embedded).
 3. *(Optional)* Run `SupplyChain_Data_Cleaning_FE.ipynb` in Jupyter Notebook to reproduce the data cleaning and feature engineering pipeline.
