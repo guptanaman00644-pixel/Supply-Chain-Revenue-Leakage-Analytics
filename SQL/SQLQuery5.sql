@@ -1,0 +1,1 @@
+select * from dbo.vw_master_supply_chain_demand;
